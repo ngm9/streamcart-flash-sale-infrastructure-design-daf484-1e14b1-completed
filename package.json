@@ -1,0 +1,36 @@
+{
+  "name": "streamcart-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StreamCart storefront API",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "backup": "tsx src/nightlyBackup.ts",
+    "start:redis": "redis-server --bind 0.0.0.0 --port 6379 --dir /var/lib/redis"
+  },
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "express": "4.21.2",
+    "multer": "1.4.5-lts.1",
+    "node-cron": "3.0.3",
+    "pg": "8.13.1",
+    "pino": "9.6.0",
+    "redis": "4.7.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "2.4.6",
+    "@types/express": "5.0.0",
+    "@types/multer": "1.4.12",
+    "@types/node": "22.10.5",
+    "@types/node-cron": "3.0.11",
+    "@types/pg": "8.11.10",
+    "tsx": "4.19.2",
+    "typescript": "5.7.2"
+  }
+}
